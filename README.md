@@ -1,3 +1,6 @@
+> **已归档 / Archived:** 本仓库已归档，源码与维护已并入 [Motiquies-OpenSource 的 `modules/neoforge-1.21.1/yuushya-2.3.0-patchouli-safety--main`](https://github.com/Motiquies/Motiquies-OpenSource/tree/main/modules/neoforge-1.21.1/yuushya-2.3.0-patchouli-safety--main)。历史提交、Release 与下载链接保留；后续修改以公开单仓为准。相关仓库总览见[仓库总览与归档说明](https://github.com/Motiquies/Motiquies-OpenSource/blob/main/docs/LEGACY-REPOSITORIES.md)。  
+> This repository is archived. Its source is now maintained in [`modules/neoforge-1.21.1/yuushya-2.3.0-patchouli-safety--main`](https://github.com/Motiquies/Motiquies-OpenSource/tree/main/modules/neoforge-1.21.1/yuushya-2.3.0-patchouli-safety--main) of Motiquies-OpenSource. Historical commits and release downloads remain available; see the [repository overview](https://github.com/Motiquies/Motiquies-OpenSource/blob/main/docs/LEGACY-REPOSITORIES.md) for related repositories.
+
 # Yuushya 2.3.0 Patchouli Safety
 
 Patch-only project for the Yuushya 2.3.0 Patchouli safety adjustment. The
